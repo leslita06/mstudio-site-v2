@@ -134,6 +134,7 @@
 .hist-fig .big{font-family:'Funnel Display';font-weight:800;font-size:clamp(92px,12vw,164px);line-height:.88;letter-spacing:-0.04em;background:linear-gradient(120deg,#5BE0CF,#0077B6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;}
 .hist-fig .big sup{font-size:.42em;vertical-align:super;font-weight:700;-webkit-text-fill-color:#5BE0CF;}
 .hist-fig .cap{color:#c5cbe6;font-size:16px;line-height:1.62;margin-top:14px;max-width:32ch;}
+.hist-fig img{width:100%;border-radius:20px;box-shadow:0 22px 55px rgba(0,0,0,.4);object-fit:cover;aspect-ratio:4/5;display:block;}
 @media(max-width:1080px){.hist-grid{grid-template-columns:1fr;gap:38px;}}
 
 /* Notre ambition — bande claire d'élan */
@@ -255,12 +256,11 @@
     <div class="hist-text reveal">
       <span class="net-eye">Notre histoire</span>
       <h2 class="disp">Pourquoi Mstudio</h2>
-      <p>L'Afrique francophone est l'une des régions les plus jeunes du monde. Chaque année, des millions de jeunes arrivent sur le marché du travail sans y trouver d'emploi stable. Et l'économie informelle — portée par des commerçants en majorité femmes et jeunes — reste fragile : précarité, exclusion financière, peu de structure.</p>
-      <p>En 2022, à Abidjan, on a fait un choix : <b>agir</b>. Mstudio est né d'une conviction simple — transformer cette économie commence par digitaliser les commerçants africains, et une startup bien construite est le véhicule le plus rapide pour y arriver.</p>
+      <p>En 2050, près d'un habitant de la planète sur quatre sera africain. C'est le continent qui se renouvelle le plus vite, et cette jeunesse arrive chaque année sur le marché du travail. La plupart rejoignent l'économie informelle, qui représente déjà près de <b>80 % des emplois</b> en Afrique francophone. Ce sont en majorité des femmes et des jeunes, souvent confrontés à la précarité et à l'exclusion financière.</p>
+      <p>Notre conviction : la technologie peut les aider à se structurer et à accéder aux services de première nécessité. Et une startup a l'agilité pour résoudre ces problèmes bien plus vite qu'un gouvernement ou un grand groupe. C'est pour ça qu'en 2022, à Abidjan, nous avons choisi d'agir, et de co-construire une à une les startups qui digitalisent les acteurs de l'informel.</p>
     </div>
     <div class="hist-fig reveal d1">
-      <div class="big">~80<sup>%</sup></div>
-      <p class="cap">des emplois en Afrique francophone reposent sur l'économie informelle.</p>
+      <img src="assets/hist-informel.jpg" alt="Actrice de l'économie informelle en Afrique francophone">
     </div>
   </div>
 </section>
@@ -281,8 +281,7 @@
       <div>
         <div class="num disp" id="apNum">100</div>
         <h4 id="apH">Tâches du playbook</h4>
-        <p id="apP">100 tâches reproductibles capitalisées sur tous nos lancements. Des méthodes éprouvées pour aller de l'idée à la Seed sans réinventer la roue.</p>
-        <a href="cofondateur.html" class="btn btn-accent" style="margin-top:26px;">Rejoins-nous</a>
+        <p id="apP">Un playbook multidisciplinaire de 100 tâches, qui couvre le marketing, le design, le produit, la tech et la finance. Chaque tâche est outillée de vidéos, de templates et de quiz, pour aller de l'idée à la Seed sans réinventer la roue.</p>
       </div>
       <div class="app-illust"><img id="apImg" src="assets/playbook.jpg" alt="Le playbook Mstudio"></div>
     </div>
@@ -337,8 +336,8 @@
       <div class="gssn-right reveal d1 feat-text">
         <span class="net-eye">Nos investisseurs</span>
         <h2 class="disp">Un réseau de Friendly VCs qui suit nos startups</h2>
-        <p>Plus de 50 fonds friendly, européens et africains, suivent nos projets dès l'EIR. Tes premières conversations ne partent pas d'un cold email : elles partent d'une relation déjà construite par le studio.</p>
-        <p>Du pre-seed à la Série A, un tour de table qui se structure en mois, pas en années. On y ajoute plus de 20 corporates partenaires curés par industrie, pour signer tes premiers grands comptes avant la levée.</p>
+        <p>Plus de 50 fonds friendly suivent nos projets dès l'EIR, et nous échangeons avec eux régulièrement. Fonds de venture capital, fonds d'impact, bailleurs de fonds et clubs de business angels, en Europe, en Afrique, en Asie et aux États-Unis.</p>
+        <p>Tes premières conversations ne partent pas d'un cold email : elles partent d'une relation déjà construite par le studio. Du pre-seed à la Série A, un tour de table qui se structure en mois, pas en années.</p>
       </div>
     </div>
   </div>
@@ -443,9 +442,9 @@ const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.t
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 const AP=[
- {n:'100',h:'Tâches du playbook',p:"100 tâches reproductibles capitalisées sur tous nos lancements. Des méthodes éprouvées pour aller de l'idée à la Seed sans réinventer la roue.",img:'assets/playbook.jpg'},
- {n:'200',h:'Agents IA',p:"200 agents IA propriétaires qui automatisent le back-office, le scoring, le support client et les opérations. Une stack qui accélère ton MVP et tes process dès le premier jour.",img:'assets/ai.jpg'},
- {n:'30',h:'Outils',p:"30 outils dont ta startup a besoin pour communiquer, construire son produit et opérationnaliser ses process. Négociés et mutualisés, prêts à l'emploi.",img:'assets/outils.png'},
+ {n:'100',h:'Tâches du playbook',p:"Un playbook multidisciplinaire de 100 tâches, qui couvre le marketing, le design, le produit, la tech et la finance. Chaque tâche est outillée de vidéos, de templates et de quiz, pour aller de l'idée à la Seed sans réinventer la roue.",img:'assets/playbook.jpg'},
+ {n:'200',h:'Agents IA',p:"200 agents IA propriétaires, connectés à tes données, à ton historique et à tes outils. Ils scorent tes clients, gèrent le support sur WhatsApp, automatisent le back-office et tes opérations. Ta startup est IA-native dès le premier jour.",img:'assets/ai.jpg'},
+ {n:'30',h:'Outils',p:"30 outils négociés et mutualisés : la même stack qu'une startup de la Silicon Valley pour communiquer, construire ton produit et opérer. De quoi être data-minded dès le démarrage.",img:'assets/outils.png'},
  {n:'500 m²',h:'Bureaux à Abidjan',p:"Près de 500 m² au rez-de-chaussée de la tour D de l'Ivoire Trade Center, au cœur du quartier des ambassades. Open space, salles de réunion, studio podcast et terrasse : un lieu pensé pour que les équipes et les cofondateurs se croisent et construisent ensemble.",img:'assets/bureaux.webp'},
  {n:'12',h:'VIP Guests par an',p:"12 VIP Guests viennent chaque année à Abidjan coacher et inspirer nos startups : tech leaders, investisseurs et opérateurs internationaux qui transmettent leur savoir-faire.",img:'assets/reseau.png'},
  {n:'1',h:'Board Member',p:"1 board member par startup, avec une expertise internationale, qui s'implique dans ton tour de table et tes décisions stratégiques.",img:'assets/ap-coreteam.jpg'},
